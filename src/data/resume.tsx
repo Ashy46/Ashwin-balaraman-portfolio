@@ -3,7 +3,7 @@ import { HomeIcon, NotebookIcon } from "lucide-react";
 
 export const DATA = {
   name: "Ashwin",
-  initials: "DV",
+  initials: "AB",
   url: "https://dillion.io",
   location: "Chicago, IL",
   locationLink: "https://www.google.com/maps/place/Chicago",
@@ -223,5 +223,42 @@ export const DATA = {
       image: "",
       video: "",
     },
-  ]
+  ],
+  hobbies: [
+    {
+      name: "Tennis",
+      emoji: "🎾",
+      blurb:
+        "Played competitively for years and co-founded PACE Tennis. Still my favorite way to reset.",
+    },
+    {
+      name: "Reading",
+      emoji: "📚",
+      blurb:
+        "Always have a book going — a mix of startups, economics, and the occasional sci-fi.",
+    },
+    {
+      name: "Poker",
+      emoji: "♠️",
+      blurb:
+        "Love the game theory and the reads. Equal parts math problem and people problem.",
+    },
+  ],
+  favoritePokemon: {
+    name: "Mudkip",
+    sprite: "/shiny-mudkip.png",
+    entry:
+      "The Mud Fish Pokémon. The fin on Mudkip's head acts as a highly sensitive radar — it can sense movements in the water and air to figure out what's happening around it without even using its eyes.",
+    note: "Mudkip is my favorite Pokémon! Definitely the cutest.",
+  },
+  greeting: "Hey there! This is Ashwin! What do you want to learn more about?",
+  viewTitles: {
+    home: "Hey there! This is Ashwin! What do you want to learn more about?",
+    whoami: "Hey there! Here's who I am!",
+    work: "Here's my work experience!",
+    resume: "Here's my résumé!",
+    projects: "Here are my past projects!",
+    hobbies: "Here are my favorite hobbies!",
+    pokemon: "Here's my favorite Pokémon!",
+  },
 } as const;

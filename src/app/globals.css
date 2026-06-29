@@ -4,33 +4,36 @@
 
 @layer base {
     :root {
-      --background: 0 0% 100%;
+      /* Soft off-white (warm ivory) page — no purple tint */
+      --background: 48 30% 97%;
       --foreground: 210 11.1% 3.53%;
 
-      --card: 0 0% 100%;
+      /* Boxes lift a touch brighter than the page */
+      --card: 48 30% 99%;
       --card-foreground: 210 11.1% 3.53%;
 
-      --popover: 0 0% 100%;
+      --popover: 48 30% 99%;
       --popover-foreground: 210 11.1% 3.53%;
 
-      --primary: 0 0% 9%;
-      --primary-foreground: 0 0% 98%;
+      /* Purple "ink" — #DD91EB */
+      --primary: 291 69% 75%;
+      --primary-foreground: 291 45% 16%;
 
-      --secondary: 0 0% 96.1%;
+      --secondary: 48 14% 93%;
       --secondary-foreground: 0 0% 9%;
 
-      --muted: 0 0% 96.1%;
+      --muted: 48 14% 93%;
       --muted-foreground: 0 0% 45.1%;
 
-      --accent: 0 0% 96.1%;
+      --accent: 48 14% 93%;
     --accent-foreground: 0 0% 9%;
 
       --destructive: 0 84.2% 60.2%;
       --destructive-foreground: 0 0% 98%;
 
-      --border: 0 0% 89.8%;
-      --input: 0 0% 89.8%;
-      --ring: 0 0% 3.9%;
+      --border: 40 12% 86%;
+      --input: 40 12% 86%;
+      --ring: 291 69% 75%;
 
       --radius: 0.5rem;
     }
@@ -45,8 +48,8 @@
       --popover: 210 11.1% 3.53%;
       --popover-foreground: 0 0% 98%;
 
-      --primary: 0 0% 98%;
-      --primary-foreground: 0 0% 9%;
+      --primary: 291 69% 75%;
+      --primary-foreground: 291 45% 16%;
 
       --secondary: 0 0% 14.9%;
       --secondary-foreground: 0 0% 98%;
@@ -62,7 +65,7 @@
 
       --border: 0 0% 14.9%;
       --input: 0 0% 14.9%;
-      --ring: 0 0% 83.1%;
+      --ring: 291 69% 75%;
     }
   }
 
@@ -72,6 +75,21 @@
     }
     body {
       @apply bg-background text-foreground;
+    }
+
+    /* Selected / highlighted text shows the purple */
+    ::selection {
+      background-color: hsl(291 69% 75%);
+      color: hsl(291 45% 16%);
+    }
+    .dark ::selection {
+      background-color: hsl(291 69% 75%);
+      color: hsl(291 45% 16%);
+    }
+
+    /* Keep pixel-art sprites crisp */
+    .pixelated {
+      image-rendering: pixelated;
     }
   }
 
