@@ -160,19 +160,39 @@ function ViewContent({ view }: { view: View }) {
     case "resume":
       return (
         <div className="space-y-5">
-          <SectionHeading>Education</SectionHeading>
-          <div className="flex flex-col gap-3">
-            {DATA.education.map((education) => (
-              <ResumeCard
-                key={education.school}
-                href={education.href}
-                logoUrl={education.logoUrl}
-                altText={education.school}
-                title={education.school}
-                subtitle={education.degree}
-                period={`${education.start} - ${education.end}`}
-              />
-            ))}
+          <div>
+            <SectionHeading>Work Experience</SectionHeading>
+            <div className="flex flex-col gap-3">
+              {DATA.work.map((work) => (
+                <ResumeCard
+                  key={work.company}
+                  logoUrl={work.logoUrl}
+                  altText={work.company}
+                  title={work.company}
+                  subtitle={work.title}
+                  href={work.href}
+                  badges={work.badges}
+                  period={`${work.start} - ${work.end ?? "Present"}`}
+                  description={work.description}
+                />
+              ))}
+            </div>
+          </div>
+          <div>
+            <SectionHeading>Education</SectionHeading>
+            <div className="flex flex-col gap-3">
+              {DATA.education.map((education) => (
+                <ResumeCard
+                  key={education.school}
+                  href={education.href}
+                  logoUrl={education.logoUrl}
+                  altText={education.school}
+                  title={education.school}
+                  subtitle={education.degree}
+                  period={`${education.start} - ${education.end}`}
+                />
+              ))}
+            </div>
           </div>
           <div className="pt-1">
             <Button asChild>
